@@ -21,3 +21,7 @@ Portable stores its music and preferences in `Power Sound Data` beside the execu
 Each release provides `SHA256SUMS.txt`. On Windows use `Get-FileHash -Algorithm SHA256 <downloaded-file>` and compare the full hash. A matching hash verifies that the file matches the published artifact; it does not establish Windows publisher trust or certify compatibility.
 
 Official website: https://power-sound.cloud1478.workers.dev/
+
+## Feedback
+
+Sign in to GitHub to [report a bug](https://github.com/cloud1478-dev/powersound-downloads/issues/new?template=bug-report.yml) or [request a feature](https://github.com/cloud1478-dev/powersound-downloads/issues/new?template=feature-request.yml). Forms cover Android, Windows Installer and Windows Portable. Issue text and attachments are public; please leave out private music and personal information.
