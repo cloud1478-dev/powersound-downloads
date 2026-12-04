@@ -1,0 +1,29 @@
+name: Feature request / เสนอฟีเจอร์
+description: Suggest an improvement to Power Sound.
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: "This request is public. Please leave out personal information. / ข้อเสนอนี้เป็นสาธารณะ ไม่ต้องใส่ข้อมูลส่วนตัว"
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform / แพลตฟอร์ม
+      options:
+        - Android
+        - Windows Installer / Portable
+        - All platforms / ทุกแพลตฟอร์ม
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do? / อยากทำอะไรให้สะดวกขึ้น?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested change / สิ่งที่อยากให้เพิ่มหรือปรับ
+    validations:
+      required: true
