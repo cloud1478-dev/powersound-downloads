@@ -1,0 +1,43 @@
+name: Bug report / แจ้งบั๊ก
+description: Report a reproducible problem in Power Sound.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Do not attach private music, email addresses, access tokens or personal data. / ข้อมูลนี้เปิดเผยสาธารณะ กรุณาไม่แนบเพลงส่วนตัว อีเมล หรือข้อมูลลับ"
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform / รุ่นที่ใช้
+      options:
+        - Android APK
+        - Windows Installer
+        - Windows Portable
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Power Sound version / เวอร์ชันแอป
+      placeholder: "1.0.2 or 0.2.0 Preview"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Device and OS / อุปกรณ์และระบบ
+      placeholder: "Android version and phone model, or Windows version"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and what happened / ขั้นตอนและอาการที่พบ
+      description: Describe what you did, what happened, and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional details / ข้อมูลเพิ่มเติม
+      description: Optional screenshot with personal information removed. No music files needed.
